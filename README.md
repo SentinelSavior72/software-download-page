@@ -1,2 +1,18 @@
-# software-download-page
-Software download page
+# Страница скачивания для GitHub Pages
+
+Визуальная копия https://software-pack-104.github.io/.github/.
+
+Сохранены HTML, CSS и изображение пароля. JavaScript заменён: нет закодированного перенаправления на чужой архив и имитации проверки целостности. Кнопка Download отключена до настройки HTTPS-ссылки в `config.js`. Шрифты и иконки загружаются с Google Fonts и cdnjs, как в оригинале.
+
+Перед публикацией укажите свой файл в `config.js` и проверьте название, версию, размер, пароль и инструкции в `index.html`: сейчас это текст исходного сайта.
+
+## Публикация
+
+1. Создайте публичный репозиторий в своём GitHub-аккаунте.
+2. Загрузите содержимое этой папки в корень ветки `main`.
+3. В Settings → Pages выберите Deploy from a branch → main → / (root) → Save.
+4. Адрес проекта: `https://USERNAME.github.io/REPOSITORY/`.
+
+Для адреса без пути создайте репозиторий `USERNAME.github.io`.
+
+Локальный просмотр: `python3 -m http.server 8080` из этой папки.
